@@ -1,3 +1,7 @@
+<!-- x-kilo: johon -->
+
+# johon deployment marker (kilo-johon-i19702)
+
 # 🚀 Getting started with Strapi
 
 Strapi comes with a full featured [Command Line Interface](https://docs.strapi.io/dev-docs/cli) (CLI) which lets you scaffold and manage your project in seconds.
